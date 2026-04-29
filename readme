@@ -1,0 +1,26 @@
+# Digital Zine Project 
+
+Sviluppo di un'interfaccia interattiva ispirata alle zine cartacee per sperimentare un'esperienza editoriale non convenzionale. 
+
+## Tech Stack
+
+* **HTML5** (Semantica per contenuti editoriali)
+* **CSS3** (Flexbox, Grid, Custom Animations, Clip-path)
+* **JavaScript ES6** (Gestione degli stati della navigazione e interazioni)
+
+## Preview
+
+Il progetto è ospitato su Neocities ed è visibile qui: [https://forche.neocities.org/]
+
+## Setup Locale
+
+Il progetto è un'applicazione frontend statica. Per visualizzarlo in locale:
+
+1. Clona la repository:
+   ```bash
+   git clone https://github.com/laithche/digital-zine.git
+   ```
+
+2. Apri la cartella nel tuo editor;
+
+3. Avvia il file index.html (consigliato l'uso di un'estensione come Live Server per una corretta gestione dei percorsi).
